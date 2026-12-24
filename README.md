@@ -19,7 +19,7 @@ u orcos contra los muertos, noche tras noche. La campaña se está haciendo de n
 - Windows 10 u 11 de 64 bits, GPU con Vulkan 1.2 o DirectX 12 y unos 2200 MB libres.
 - Se descomprime y se abre `AgeOfRot.exe`. El exe no está firmado: si Windows muestra «Windows protegió su PC», tocá
   «Más información» y después «Ejecutar de todas formas».
-- SHA-256 del zip: `227aed0e5be5f4902ebc9925402ab739d036ea84d874d5f111b1d4c8b41a19fe`
+- SHA-256 del zip: `480f3d8b557b238359c10c735a4e4b5d8e2dc6282370cecbecc42bd2da58d1a9`
 
 ---
 
